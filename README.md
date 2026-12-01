@@ -19,12 +19,6 @@ I'm exploring full-stack opportunities in Germany, especially with teams that va
   </a>
 </p>
 
-### 💼 Experience
-
-- **Senior Software Engineer** · Manulife (2022–Present)
-- **Software Engineer** · Newegg (2021–2022)
-- **Software Engineer** · Hucai (2017–2021)
-
 ### 🛠️ Technical Skills
 
 **Frontend Development**
