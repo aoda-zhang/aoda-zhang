@@ -19,8 +19,8 @@ Senior Software Engineer with 9+ years of experience building scalable enterpris
 
 ### 🛠️ Tech Stack
 
-- **Frontend:** React, TypeScript
-- **Backend:** Node.js, NestJS, REST APIs
+- **Frontend:** React.js | TypeScript | JavaScript (ES6+) | React Native | Microfrontend Architecture
+- **Backend:** Node.js | NestJS | Express.js | REST APIs | Microservices Architecture
 - **Engineering:** Modular architecture, automated testing, CI/CD, AI-assisted development
 
 ---
