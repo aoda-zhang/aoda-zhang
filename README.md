@@ -1,43 +1,39 @@
-# Qi Zhang
+# Qi Zhang (Aoda)
 
-## Senior Software Engineer
+### Senior Software Engineer | React · TypeScript · Node.js
 
-Hello! I'm Qi Zhang, you can call me Aoda, I am a Senior Software Engineer with 9+ years of experience in full-stack development, specializing in frontend and backend engineering for investment management, e-commerce, and enterprise applications. 
+Senior Software Engineer with 9+ years of experience building web applications and enterprise software, specializing in frontend engineering, full-stack development, and AI-assisted engineering.
 
-I currently work at Manulife, developing and modernizing financial technology platforms using TypeScript, React.js, Node.js, NestJS, Express.js, MongoDB, and REST APIs within microservices and microfrontend architectures.
+🇩🇪 **Open to Software Engineering Opportunities in Germany**
 
-🇩🇪 Open to Opportunities in Germany
+\<p align="left">   \<a href="[https://www.linkedin.com/in/qizhang1994](https://www.linkedin.com/in/qizhang1994)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:zhangqi20231994\@gmail.com">     \<img src="[https://img.shields.io/badge/EMAIL-EA4335?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EA4335?style=flat\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
 
-I'm exploring full-stack opportunities in Germany, especially with teams that value engineering excellence and clean architecture. I already hold a valid work permit for Germany, so no visa sponsorship is required.
+---
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/aodazhang/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:zhangqi20231994@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+### 🛠️ Tech Stack
 
-### 🛠️ Technical Skills
+- **Frontend:** React, TypeScript
+- **Backend:** Node.js, NestJS, REST APIs
+- **Engineering:** Modular architecture, automated testing, CI/CD, AI-assisted development
 
-**Frontend Development**
+---
 
-- JavaScript (ES6+), TypeScript, React, React Native
-- Responsive Web Design, Microfrontend Architecture, Design Tokens
+### 🚀 Featured Project
 
-**Backend Development**
+[**PawHaven**](https://pawhaven.work/) — Open-Source Animal Rescue Platform
 
-- Node.js, Express.js, NestJS
-- REST APIs, Microservices Architecture, API Integration
-  
-**AI-Assisted Engineering**
+An independently built platform connecting animal rescuers, volunteers, shelters, and adopters.
 
-- AI Agent Development and Orchestration
-- AI-Assisted Software Engineering
-- Automated Code Review and Engineering Workflow Design
+- Built 7 functional modules from scratch.
+- Designed a microservices backend with an API Gateway and 3 independently deployed services.
+- Created reusable AI-assisted workflows for development, testing, code reviews, and architecture validation.
 
-### 🚀 Open Source Projects
+**Tech Stack:** React · TypeScript · NestJS · Node.js · MongoDB · Microservices
 
-**[PawHaven](https://pawhaven.work/)** — An actively developed open-source animal rescue platform dedicated to making a meaningful difference for animals in need by connecting volunteers, shelters, and adopters through technology.
-[![hero2.png](https://i.postimg.cc/SN1wfNPZ/hero2.png)](https://postimg.cc/w7Jf6HgJ)
+\<p align="center">
+&#x20; \<a href="[https://pawhaven.work/](https://pawhaven.work/)">
+&#x20;   \<img src="[https://i.postimg.cc/SN1wfNPZ/hero2.png](https://i.postimg.cc/SN1wfNPZ/hero2.png)" alt="PawHaven" width="100%" />
+&#x20; \</a>
+\</p>
+
+**[Live](https://pawhaven.work/) · [Source Code](https://github.com/aoda-zhang/PawHaven-FullStack-React-NodeJS)**
