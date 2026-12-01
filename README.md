@@ -2,7 +2,7 @@
 
 ### Senior Software Engineer | React · TypeScript · Node.js
 
-Senior Software Engineer with 9+ years of experience building web applications and enterprise software, specializing in frontend engineering, full-stack development, and AI-assisted engineering.
+Senior Software Engineer with 9+ years of experience building scalable enterprise applications, specializing in frontend engineering, full-stack development, and AI-assisted engineering.
 
 🇩🇪 **Open to Software Engineering Opportunities in Germany**
 
