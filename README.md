@@ -1,6 +1,6 @@
 # Qi Zhang (Aoda)
 
-### Senior Software Engineer | React · TypeScript · Node.js
+### Senior Software Engineer | React · TypeScript · Node.js | End-to-End Full-Stack Delivery | Microservices | AI-Assisted Engineering
 
 Senior Software Engineer with 9+ years of experience building scalable enterprise applications, specializing in frontend engineering, full-stack development, and AI-assisted engineering.
 
