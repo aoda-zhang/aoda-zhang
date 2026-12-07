@@ -19,9 +19,9 @@
 
 ### 🛠️ Tech Stack
 
-- **Frontend:** React.js | TypeScript | JavaScript (ES6+) | React Native | Tailwind CSS | Microfrontend Architecture
+- **Frontend:** React.js | TypeScript | JavaScript (ES6+) | React Native | Microfrontend Architecture
 - **Backend:** Node.js | NestJS | Express.js | REST APIs | Microservices Architecture
-- **Engineering:** Monorepo | Modular architecture | Automated testing | CI/CD | AI-assisted development
+- **Engineering:** Modular architecture, automated testing, CI/CD, AI-assisted development
 
 ---
 
@@ -31,6 +31,6 @@
 
 Outside of work, I independently designed and built PawHaven, an open-source animal rescue platform, covering end-to-end system design and full-stack development with AI-assisted engineering. This experience reinforced my belief that software engineering goes beyond coding to include problem-solving, systems thinking, and continuous improvement.
 
-**Tech Stack:** React · TypeScript · NestJS · Node.js · MongoDB · Microservices
+**Tech Stack:** React · TypeScript · Tailwind CSS · NestJS · Node.js · MongoDB · Microservices · Monorepo
 
 [![hero2.png](https://i.postimg.cc/SN1wfNPZ/hero2.png)](https://postimg.cc/w7Jf6HgJ)
