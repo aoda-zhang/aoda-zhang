@@ -29,8 +29,6 @@
 
 **[Live](https://pawhaven.work/) · [Source Code](https://github.com/aoda-zhang/PawHaven-FullStack-React-NodeJS)**
 
-An independently built platform connecting animal rescuers, volunteers, shelters, and adopters.
-
 Outside of work, I independently designed and built PawHaven, an open-source animal rescue platform, covering end-to-end system design and full-stack development with AI-assisted engineering. This experience reinforced my belief that software engineering goes beyond coding to include problem-solving, systems thinking, and continuous improvement.
 
 **Tech Stack:** React · TypeScript · NestJS · Node.js · MongoDB · Microservices
