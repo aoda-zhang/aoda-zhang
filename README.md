@@ -31,19 +31,7 @@
 
 An independently built platform connecting animal rescuers, volunteers, shelters, and adopters.
 
-- Built an animal rescue platform from scratch using React, TypeScript
-and NestJS, delivering 7 core modules covering animal reporting,
-volunteer coordination, rescue education and shelter integration.
-
-- Architected and designed the system end-to-end, implementing a
-microservices architecture with an API Gateway and 3 independently
-deployed services, alongside containerized deployments, Kubernetes
-orchestration and CI/CD pipelines.
-
-- Built an AI-powered development workflow using reusable skills and
-commands, covering the full development lifecycle from requirement
-analysis and implementation to testing, code reviews, and architecture
-validation.
+Outside of work, I independently designed and built PawHaven, an open-source animal rescue platform, covering end-to-end system design and full-stack development with AI-assisted engineering. This experience reinforced my belief that software engineering goes beyond coding to include problem-solving, systems thinking, and continuous improvement.
 
 **Tech Stack:** React · TypeScript · NestJS · Node.js · MongoDB · Microservices
 
