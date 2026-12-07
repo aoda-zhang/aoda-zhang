@@ -19,9 +19,9 @@
 
 ### 🛠️ Tech Stack
 
-- **Frontend:** React.js | TypeScript | JavaScript (ES6+) | React Native | Microfrontend Architecture
+- **Frontend:** React.js | TypeScript | JavaScript (ES6+) | React Native | Tailwind CSS | Microfrontend Architecture
 - **Backend:** Node.js | NestJS | Express.js | REST APIs | Microservices Architecture
-- **Engineering:** Modular architecture, automated testing, CI/CD, AI-assisted development
+- **Engineering:** Monorepo | Modular architecture | Automated testing | CI/CD | AI-assisted development
 
 ---
 
