@@ -2,7 +2,7 @@
 
 ### Full Stack Engineer | React · TypeScript · Node.js
 
-9+ years of experience building enterprise applications, with a focus on frontend engineering, full-stack development, and AI-assisted engineering.
+9+ years of experience in end-to-end software engineering, building scalable applications with modern technologies and frameworks, with a focus on system architecture and AI-assisted development.
 
 🇩🇪 **Open to Software Engineering Opportunities in Germany**
 
