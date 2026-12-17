@@ -4,7 +4,7 @@
 
 9+ years of experience in end-to-end software engineering, building scalable applications with modern technologies and frameworks, with a focus on system architecture and AI-assisted development.
 
-🇩🇪 **Open to Software Engineering Opportunities in Germany**
+**Open to Software Engineering Opportunities in Germany**
 
 <p align="left">
   <a href="https://www.linkedin.com/in/qizhang1994">
